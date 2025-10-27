@@ -1,0 +1,6 @@
+
+{
+  "name": "Gestore Tempo di Volo",
+  "description": "Un'applicazione per gestire i tempi di volo degli aeromodelli con un timer per il conto alla rovescia e annunci vocali basati su Gemini.",
+  "requestFramePermissions": []
+}
